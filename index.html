@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Garimpo BOT - Sistema de gerenciamento de ofertas para afiliados.">
+    <title>Garimpo BOT | Tecnologia e Ofertas</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #090e0c;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 20px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            border-bottom: 1px solid #263c30;
+        }
+
+        .marca {
+            color: #39e879;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-right: 18px;
+        }
+
+        nav a:hover {
+            color: #39e879;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: radial-gradient(
+                ellipse at top,
+                #173c29,
+                #090e0c 75%
+            );
+        }
+
+        .logo {
+            width: 220px;
+            max-width: 80%;
+            border-radius: 24px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 7vw, 65px);
+            color: #39e879;
+        }
+
+        h2 {
+            color: #39e879;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        h3 {
+            color: #f5c451;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 20px auto;
+            color: #c3cec7;
+            font-size: 19px;
+        }
+
+        .status {
+            display: inline-block;
+            background: #26351d;
+            color: #f5c451;
+            padding: 8px 18px;
+            border-radius: 30px;
+        }
+
+        .botao {
+            display: inline-block;
+            background: #39e879;
+            color: #07140b;
+            padding: 14px 28px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        section {
+            max-width: 1150px;
+            margin: auto;
+            padding: 55px 25px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #111c16;
+            border: 1px solid #284533;
+            border-radius: 16px;
+            padding: 25px;
+        }
+
+        .card p {
+            color: #c3cec7;
+        }
+
+        .icone {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .painel {
+            background: #101a14;
+            border: 1px solid #284533;
+            padding: 25px;
+            border-radius: 18px;
+        }
+
+        .numero {
+            color: #39e879;
+            font-size: 36px;
+            font-weight: bold;
+        }
+
+        .aviso {
+            color: #f5c451;
+            margin-top: 20px;
+        }
+
+        .texto {
+            color: #c3cec7;
+            margin-bottom: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            border-top: 1px solid #284533;
+            color: #a1afa5;
+        }
+
+        footer a {
+            color: #39e879;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav a {
+                font-size: 14px;
+                margin: 0 7px;
+            }
+
+            .hero {
+                padding: 45px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="marca">🤖 Garimpo BOT</div>
+
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#recursos">Recursos</a>
+            <a href="#demonstracao">Demonstração</a>
+            <a href="#privacidade">Privacidade</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+
+        <img src="logo.png"
+             alt="Logotipo Garimpo BOT"
+             class="logo"
+             onerror="this.style.display='none'">
+
+        <br>
+
+        <span class="status">
+            Aplicação em desenvolvimento
+        </span>
+
+        <h1>Garimpo BOT</h1>
+
+        <p>
+            Tecnologia para identificar, organizar e
+            gerenciar oportunidades de ofertas para
+            afiliados.
+        </p>
+
+        <a class="botao" href="#demonstracao">
+            Conheça o sistema
+        </a>
+
+    </div>
+
+    <section id="sobre">
+
+        <h2>Sobre o Garimpo BOT</h2>
+
+        <p class="texto">
+            O Garimpo BOT é uma aplicação independente
+            de uso próprio, desenvolvida para auxiliar
+            no gerenciamento de ofertas e na organização
+            de produtos para divulgação como afiliado.
+        </p>
+
+        <p class="texto">
+            O projeto utiliza Python, Streamlit e SQLite.
+            As integrações externas serão implementadas
+            conforme as permissões e condições de uso
+            das respectivas plataformas.
+        </p>
+
+    </section>
+
+    <section id="recursos">
+
+        <h2>Funcionalidades</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <div class="icone">🔍</div>
+                <h3>Busca de ofertas</h3>
+                <p>
+                    Monitoramento de produtos por meio
+                    de integrações autorizadas.
+                    Funcionalidade planejada.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icone">🏷️</div>
+                <h3>Filtro de descontos</h3>
+                <p>
+                    Desconto mínimo configurável,
+                    inicialmente definido em 50%.
+                    Implementado e testado localmente.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icone">🛡️</div>
+                <h3>Controle de duplicidade</h3>
+                <p>
+                    Identificação de produtos repetidos
+                    para evitar cadastros duplicados.
+                    Implementado.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icone">📊</div>
+                <h3>Painel administrativo</h3>
+                <p>
+                    Gerenciamento de ofertas,
+                    configurações e indicadores.
+                    Implementado localmente.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icone">⏱️</div>
+                <h3>Agendamento</h3>
+                <p>
+                    Planejamento de publicações com
+                    intervalo e limite diário configuráveis.
+                    Funcionalidade planejada.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icone">🔗</div>
+                <h3>Links de afiliados</h3>
+                <p>
+                    Divulgação de produtos com links
+                    de afiliado, conforme os recursos
+                    autorizados pela plataforma.
+                    Integração planejada.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="demonstracao">
+
+        <h2>Demonstração do sistema</h2>
+
+        <div class="painel">
+
+            <h3>🤖 Garimpo BOT - Dashboard</h3>
+
+            <div class="grid">
+
+                <div class="card">
+                    <p>Ofertas cadastradas</p>
+                    <div class="numero">2</div>
+                </div>
+
+                <div class="card">
+                    <p>Ofertas publicadas</p>
+                    <div class="numero">0</div>
+                </div>
+
+                <div class="card">
+                    <p>Na fila</p>
+                    <div class="numero">2</div>
+                </div>
+
+                <div class="card">
+                    <p>Desconto mínimo</p>
+                    <div class="numero">50%</div>
+                </div>
+
+            </div>
+
+            <p class="aviso">
+                Demonstração ilustrativa baseada nos
+                testes locais com produtos fictícios.
+                Nenhuma oferta real foi publicada.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="privacidade">
+
+        <h2>Política de privacidade</h2>
+
+        <p class="texto">
+            Este site possui finalidade informativa
+            e não solicita cadastro, senhas ou
+            informações de pagamento.
+        </p>
+
+        <p class="texto">
+            A página não utiliza ferramentas próprias
+            de rastreamento ou publicidade. O serviço
+            de hospedagem GitHub Pages pode processar
+            informações técnicas de acesso conforme
+            sua política de privacidade.
+        </p>
+
+        <p class="texto">
+            O sistema administrativo é executado
+            separadamente, em ambiente local.
+            Credenciais de integração e bancos de dados
+            não são disponibilizados neste site.
+        </p>
+
+        <p class="texto">
+            Esta política será atualizada antes da
+            disponibilização de novas funcionalidades
+            que envolvam tratamento de dados pessoais.
+        </p>
+
+        <h3>Aviso de afiliados</h3>
+
+        <p class="texto">
+            O Garimpo BOT poderá divulgar links de
+            afiliados e receber comissões por compras
+            qualificadas. Preços, descontos e
+            disponibilidade podem sofrer alterações.
+        </p>
+
+        <h3>Independência</h3>
+
+        <p class="texto">
+            O Garimpo BOT é um projeto independente.
+            Não representa oficialmente o Mercado Livre,
+            o WhatsApp ou outras plataformas.
+        </p>
+
+    </section>
+
+    <footer>
+
+        <p>🤖 Garimpo BOT © 2026</p>
+        <p>Tecnologia, organização e oportunidades.</p>
+
+        <p>
+            <a href="#privacidade">
+                Política de privacidade
+            </a>
+            |
+            <a href="https://github.com/Pedro8151/garimpo-bot-site">
+                Repositório do site
+            </a>
+        </p>
+
+    </footer>
+
+</body>
+</html>
